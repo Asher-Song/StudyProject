@@ -1,0 +1,24 @@
+# Keil / MDK 编译产物
+*.o
+*.d
+*.axf
+*.hex
+*.map
+*.dep
+*.lnp
+*.dbgconf
+*.sct
+*.htm
+*.log
+*.bak
+*.tmp
+*.1
+
+# 编译输出目录
+MDK-ARM/Balance_car/
+MDK-ARM/*.build_log.htm
+MDK-ARM/Balance_car_Target 1.dep
+
+# 系统文件
+Thumbs.db
+.DS_Store
